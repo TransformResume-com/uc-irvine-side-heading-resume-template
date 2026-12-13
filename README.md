@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/uc-irvine-side-heading-resume-template?ref=github)
 
-![UC Irvine Side Heading Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a261bf-e9c4-739d-b245-3d8ac748e6c3/1797061300377.webp)
+![UC Irvine Side Heading Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a261bf-e9c4-739d-b245-3d8ac748e6c3/1797154200852.webp)
 
 [Download the sample PDF](uc-irvine-side-heading-resume-template.pdf)
 
