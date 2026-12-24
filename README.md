@@ -10,6 +10,14 @@
 
 A one-page resume for undergraduate students with section titles in a narrow left column and the details on the right. Good for students with a few internships or research roles who want a clean, easy-to-scan page.
 
+## Who this is for
+
+Students and graduates of UC Irvine Side Heading (UCI) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+UC Irvine Side Heading resume template, UC Irvine Side Heading resume, UC Irvine Side Heading CV, UCI resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
